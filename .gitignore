@@ -1,3 +1,41 @@
+# -- Cadence
+# Bloqueos, logs y temporales
+*.cdslck*
+*.log
+*.log.*
+.cadence/
+*~
+
+# Rutas del servidor y configuración local
+cds.lib
+.cdsinit
+.cdsenv
+
+# Resultados de simulación
+simulation/
+psf/
+*.raw
+
+# PDK, modelos y reglas (por si se copian por error)
+gpdk*/
+tsmc*/
+umc*/
+models/
+*.scs
+*.lib
+!cds.lib
+cds.lib
+*.tf
+*.drf
+*.rul
+
+# Comprimidos con copias completas
+*.tar.gz
+*.zip
+
+*.oa-
+*.bak
+*.kicad_prl
 # LaTeX build artifacts (scoped to docs/ so the LTspice .log in simulation/ stays tracked)
 docs/*.aux
 docs/*.log
