@@ -25,7 +25,8 @@ Expected parameters for the Quadrature Ring Oscillator are as follows:
 
 # Circuit Design - Cadence
 ![Schematic](src/README/image.png)
-
+# Circuit Layout - Cadence
+![Layout](src/README/Layout.jpeg)
 ## PCB - Breakout Board
 
 A breakout board was designed in KiCad to test the oscillator if the chip is fabricated with DIP-40 and DIP-20 versions. The breakout board provides access to the oscillator's power and output pins, allowing for easy connection to lab equipment for testing and measurement.
